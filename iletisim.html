@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Lens Optik</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="logo.png" alt="Lens Optik Logo" class="h-10 w-auto">
+                <span class="text-3xl font-black primary-text hidden sm:block">Lens Optik</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 font-semibold">
+                <a href="index.html#hizmetler" class="hover:text-primary-text transition duration-300">Hizmetler</a>
+                <a href="neden-biz.html" class="hover:text-primary-text transition duration-300">Neden Biz?</a>
+                <a href="index.html#yorumlar" class="hover:text-primary-text transition duration-300">Yorumlar</a>
+                <a href="iletisim.html" class="hover:text-primary-text transition duration-300">İletişim</a>
+            </nav>
+            <a href="iletisim.html" class="hidden md:block primary-color text-white px-6 py-2 rounded-full font-bold hover:primary-dark transition duration-300 shadow-md">
+                Randevu Al
+            </a>
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-button md:hidden text-gray-600 hover:text-primary-text focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <nav>
+            <a href="index.html#hizmetler" class="font-semibold text-gray-700">Hizmetler</a>
+            <a href="neden-biz.html" class="font-semibold text-gray-700">Neden Biz?</a>
+            <a href="index.html#yorumlar" class="font-semibold text-gray-700">Yorumlar</a>
+            <a href="iletisim.html" class="font-semibold text-gray-700">İletişim</a>
+            <a href="iletisim.html" class="primary-color text-white px-6 py-2 rounded-full font-bold hover:primary-dark transition duration-300 shadow-md text-center">Randevu Al</a>
+        </nav>
+    </div>
+
+    <!-- İletişim & Konum -->
+    <section id="iletisim" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center secondary-color mb-16">
+                Bize Ulaşın ve Randevu Alın
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- İletişim Formu -->
+                <div class="bg-gray-50 p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-2xl font-bold secondary-color mb-6">Hızlı İletişim Formu</h3>
+                    <form id="contact-form" action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Adınız Soyadınız</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full border border-gray-300 rounded-xl p-3 focus:ring-primary-text focus:border-primary-text" placeholder="Adınız Soyadınız" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700">Telefon Numaranız</label>
+                            <input type="tel" id="phone" name="phone" class="mt-1 block w-full border border-gray-300 rounded-xl p-3 focus:ring-primary-text focus:border-primary-text" placeholder="(5xx) xxx xx xx" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Mesajınız / Sorunuz</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full border border-gray-300 rounded-xl p-3 focus:ring-primary-text focus:border-primary-text" placeholder="Hangi hizmetimizle ilgileniyorsunuz?" required></textarea>
+                        </div>
+                        <button type="submit" class="primary-color text-white px-6 py-3 rounded-2xl font-bold w-full hover:primary-dark transition duration-300 shadow-lg">
+                            Bilgi Almak İstiyorum
+                        </button>
+                        <p class="text-xs text-gray-500 pt-2 text-center">Formu doldurarak WhatsApp üzerinden bize ulaşabilirsiniz.</p>
+                    </form>
+                </div>
+
+                <!-- İletişim Bilgileri ve Harita -->
+                <div class="space-y-8">
+                    <!-- Bilgiler -->
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border-l-4 border-primary-text">
+                        <h3 class="text-2xl font-bold secondary-color mb-4">Genel İletişim</h3>
+                        <p class="flex items-center text-gray-700 mb-3"><svg class="w-5 h-5 primary-text mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg> Telefon: <a href="tel:+905055963216" class="ml-2 hover:primary-text font-bold">+90 505 596 32 16</a></p>
+                        <p class="flex items-center text-gray-700 mb-3"><svg class="w-5 h-5 primary-text mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path></svg> E-posta: <a href="mailto:info@lensoptik.com" class="ml-2 hover:primary-text font-bold">info@lensoptik.com</a></p>
+                        <p class="flex items-start text-gray-700"><svg class="w-5 h-5 primary-text mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg> Adres: Şifa, İnönü Cd. No:147, 44100 Malatya Merkez/Malatya</p>
+                    </div>
+
+                    <!-- Harita -->
+                    <div class="w-full h-64 rounded-3xl shadow-xl overflow-hidden">
+                        <img src="harita.png" alt="Lens Optik Konum Haritası" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Koyu Arkaplan -->
+    <footer class="bg-white text-gray-800 py-12 border-t-2 border-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-gray-300 pb-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="logo.png" alt="Lens Optik Logo" class="h-8 w-auto">
+                        <h4 class="text-xl font-black text-gray-800">Lens Optik</h4>
+                    </div>
+                    <p class="text-gray-600 text-sm">Göz sağlığınız ve görüş kaliteniz için en iyi hizmeti sunuyoruz.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-gray-800">Hızlı Bağlantılar</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html#hizmetler" class="text-gray-600 hover:text-gray-800 transition duration-300">Hizmetlerimiz</a></li>
+                        <li><a href="neden-biz.html" class="text-gray-600 hover:text-gray-800 transition duration-300">Neden Biz?</a></li>
+                        <li><a href="index.html#yorumlar" class="text-gray-600 hover:text-gray-800 transition duration-300">Müşteri Yorumları</a></li>
+                        <li><a href="iletisim.html" class="text-gray-600 hover:text-gray-800 transition duration-300">İletişim</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-gray-800">İletişim</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>Tel: +90 505 596 32 16</li>
+                        <li>E-posta: info@lensoptik.com</li>
+                        <li>Adres: Şifa, İnönü Cd. No:147, 44100 Malatya Merkez/Malatya</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-gray-800">Sosyal Medya</h4>
+                    <!-- Basit SVG Sosyal Medya İkonları -->
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/lensoptik44/" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-800 transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-sm text-gray-500 mt-4">Tüm Hakları Saklıdır. | <a href="#" class="hover:text-primary-text text-gray-600">Gizlilik Politikası</a></p>
+        </div>
+    </footer>
+
+    <!-- Phone Search Modal -->
+    <div id="phoneSearchModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden items-center justify-center">
+        <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full mx-4 relative">
+            <button id="closeSearchModal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <h3 class="text-2xl font-bold secondary-color mb-4">Telefon Numarası Ara</h3>
+            <div class="space-y-4">
+                <input type="text" id="phoneSearchInput" placeholder="Telefon numarasını girin (örn: 505 596 32 16)" class="w-full border border-gray-300 rounded-xl p-3 focus:ring-2 focus:ring-primary-text focus:border-primary-text">
+                <button id="executeSearch" class="w-full primary-color text-white px-6 py-3 rounded-xl font-bold hover:primary-dark transition duration-300">
+                    Ara
+                </button>
+                <div id="searchResults" class="mt-4 hidden">
+                    <div class="bg-gray-50 p-4 rounded-xl">
+                        <p id="searchResultsText" class="text-sm text-gray-700"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Phone Search Button -->
+    <button id="phoneSearch" class="fixed bottom-24 right-8 bg-green-600 text-white p-4 rounded-full shadow-2xl hover:bg-green-700 transition-all duration-300 z-50 flex items-center justify-center w-14 h-14">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+        </svg>
+    </button>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-8 right-8 bg-primary-color text-white p-4 rounded-full shadow-2xl hover:primary-dark transition-all duration-300 opacity-0 pointer-events-none z-50 flex items-center justify-center w-14 h-14">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lens Optik - Gözlük ve Göz Sağlığı Merkezi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="#home" class="flex items-center space-x-3">
+                <img src="logo.png" alt="Lens Optik Logo" class="h-10 w-auto">
+                <span class="text-3xl font-black primary-text hidden sm:block">Lens Optik</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 font-semibold">
+                <a href="#hizmetler" class="hover:text-primary-text transition duration-300">Hizmetler</a>
+                <a href="neden-biz.html" class="hover:text-primary-text transition duration-300">Neden Biz?</a>
+                <a href="#yorumlar" class="hover:text-primary-text transition duration-300">Yorumlar</a>
+                <a href="iletisim.html" class="hover:text-primary-text transition duration-300">İletişim</a>
+            </nav>
+            <a href="iletisim.html" class="hidden md:block primary-color text-white px-6 py-2 rounded-full font-bold hover:primary-dark transition duration-300 shadow-md">
+                Randevu Al
+            </a>
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-button md:hidden text-gray-600 hover:text-primary-text focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <nav>
+            <a href="#hizmetler" class="font-semibold text-gray-700">Hizmetler</a>
+            <a href="neden-biz.html" class="font-semibold text-gray-700">Neden Biz?</a>
+            <a href="#yorumlar" class="font-semibold text-gray-700">Yorumlar</a>
+            <a href="iletisim.html" class="font-semibold text-gray-700">İletişim</a>
+            <a href="iletisim.html" class="primary-color text-white px-6 py-2 rounded-full font-bold hover:primary-dark transition duration-300 shadow-md text-center">Randevu Al</a>
+        </nav>
+    </div>
+
+    <!-- 1. Giriş (Hero) Alanı -->
+    <section id="home" class="relative hero-bg pt-24 pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                <!-- Sol Taraf: Başlık ve CTA -->
+                <div class="lg:col-span-7 xl:col-span-7">
+                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight secondary-color mb-6">
+                        Gözleriniz İçin <span class="primary-text font-black">En İyisi</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-10 max-w-lg">
+                        Modern gözlük çerçeveleri, kaliteli lensler ve uzman optometristlerle göz sağlığınızı en üst seviyede tutun.
+                    </p>
+                    <!-- ANA CTA Butonları -->
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                        <a href="#hizmetler" class="primary-color text-white px-10 py-4 rounded-full font-extrabold text-lg transition duration-300 hover:opacity-90 shadow-xl shadow-primary">
+                            Hizmetlerimizi Gör
+                        </a>
+                        <a href="tel:+905055963216" class="bg-white primary-text border-2 border-primary-text px-10 py-4 rounded-full font-extrabold text-lg transition duration-300 hover:bg-primary-text hover:text-white shadow-md flex items-center justify-center">
+                             <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            Hemen Ara
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sağ Taraf: Görsel -->
+                <div class="mt-16 lg:mt-0 lg:col-span-5 xl:col-span-5 relative">
+                    <div class="absolute -top-10 -right-10 w-48 h-48 bg-primary-text rounded-full opacity-10 blur-3xl hidden lg:block"></div>
+                    <div class="w-full h-96 rounded-3xl shadow-2xl transform transition duration-500 hover:scale-[1.02] overflow-hidden">
+                        <img src="resimler/ana sayfa resmi.png" alt="Lens Optik Ana Sayfa" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Hizmetler / Ders Paketleri -->
+    <section id="hizmetler" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center secondary-color mb-16">
+                Hizmetlerimiz
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+
+                <!-- Hizmet 1: Gözlük Çerçeveleri -->
+                <div class="bg-gray-50 p-8 rounded-3xl shadow-soft hover:shadow-xl transition duration-500 transform hover:-translate-y-2 border-t-4 border-[#303f9f]">
+                    <div class="text-primary-text mb-4">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold secondary-color mb-2">Gözlük Çerçeveleri</h3>
+                    <p class="text-gray-600 mb-6">Geniş marka yelpazesi ile şık ve konforlu gözlük çerçeveleri.</p>
+                    <!-- İkincil açıklama kutusu -->
+                    <div class="text-lg font-semibold text-gray-700 mb-6 bg-primary-color/10 p-3 rounded-lg border-l-4 border-primary-text">
+                        Erkek, kadın ve çocuk modelleri ile her yaş ve tarza uygun seçenekler.
+                    </div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Premium Markalar</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Geniş Model Yelpazesi</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Özel Tasarım Hizmeti</li>
+                    </ul>
+                    <a href="iletisim.html" class="block text-center primary-color text-white px-6 py-3 rounded-xl font-bold hover:primary-dark transition duration-300 shadow-md">
+                        Bilgi Al & Randevu
+                    </a>
+                </div>
+
+                <!-- Hizmet 3: Lens ve Camlar -->
+                <div class="bg-gray-50 p-8 rounded-3xl shadow-soft hover:shadow-xl transition duration-500 transform hover:-translate-y-2 border-t-4 border-[#303f9f]">
+                    <div class="text-primary-text mb-4">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold secondary-color mb-2">Lens ve Camlar</h3>
+                    <p class="text-gray-600 mb-6">Yüksek kaliteli gözlük camları ve kontakt lens çözümleri.</p>
+                    <!-- Fiyat alanı kaldırıldı, yerine bilgi metni eklendi -->
+                    <div class="text-lg font-semibold text-gray-700 mb-6 bg-primary-color/10 p-3 rounded-lg border-l-4 border-primary-text">
+                        Blue light koruma, anti-refle kaplama ve özel lens seçenekleri.
+                    </div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Premium Lens Markaları</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Kontakt Lens Hizmeti</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Özel Kaplama Seçenekleri</li>
+                    </ul>
+                    <a href="iletisim.html" class="block text-center primary-color text-white px-6 py-3 rounded-xl font-bold hover:primary-dark transition duration-300 shadow-md mt-4">
+                        Bilgi Al & Randevu
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Galeri Bölümü -->
+    <section id="galeri" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center secondary-color mb-16">
+                Galeri
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="resimler/gozlukler.jpeg" alt="Gözlükler" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="resimler/gozlukler2.jpeg" alt="Gözlükler 2" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="resimler/gozlukler3.jpeg" alt="Gözlükler 3" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-2">
+                    <img src="resimler/WhatsApp Image 2025-12-25 at 13.19.59.jpeg" alt="Lens Optik" class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Referanslar / Yorumlar -->
+    <section id="yorumlar" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center secondary-color mb-16">
+                Müşterilerimiz Ne Dedi?
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Yorum 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-sm text-gray-400 ml-auto">bir ay önce</span>
+                    </div>
+                    <p class="text-lg italic text-gray-700 mb-6">
+                        "Gözlük seçiminde çok zorlanıyordum ama Lens Optik'teki uzman ekibin yardımıyla mükemmel bir çerçeve buldum. Hem çok şık hem de çok rahat. Kesinlikle tavsiye ederim!"
+                    </p>
+                    <div class="flex items-center">
+                        <img class="w-14 h-14 rounded-full object-cover mr-4 ring-2 ring-primary-text"
+                             src="https://placehold.co/150x150/4285F4/ffffff?text=G"
+                             alt="Müşteri Profili Gözde Ayhan">
+                        <div>
+                            <p class="font-bold text-lg primary-text">Gözde Ayhan</p>
+                            <p class="text-sm text-gray-500">Müşteri</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Yorum 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-lg transition duration-300">
+                     <div class="flex items-center mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-sm text-gray-400 ml-auto">bir ay önce</span>
+                    </div>
+                    <p class="text-lg italic text-gray-700 mb-6">
+                        "Gözlük çerçevesi almak için geldim, çok geniş bir seçenek vardı. Personel çok yardımcı oldu ve bana mükemmel uyum sağlayan bir çerçeve buldum. Hem şık hem de çok rahat. Kesinlikle tavsiye ederim!"
+                    </p>
+                    <div class="flex items-center">
+                        <img class="w-14 h-14 rounded-full object-cover mr-4 ring-2 ring-primary-text"
+                             src="https://placehold.co/150x150/34A853/ffffff?text=A"
+                             alt="Müşteri Profili Azra Koç">
+                        <div>
+                            <p class="font-bold text-lg primary-text">Azra Koç</p>
+                            <p class="text-sm text-gray-500">Müşteri</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Yorum 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-lg transition duration-300">
+                     <div class="flex items-center mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-sm text-gray-400 ml-auto">2 ay önce</span>
+                    </div>
+                    <p class="text-lg italic text-gray-700 mb-6">
+                        "İlk gözlüğümü buradan aldım ve hiç zorlanmadım. Çerçeve seçiminden cam montajına kadar her aşamada çok yardımcı oldular. Hizmet kalitesi gerçekten çok yüksek!"
+                    </p>
+                    <div class="flex items-center">
+                        <img class="w-14 h-14 rounded-full object-cover mr-4 ring-2 ring-primary-text"
+                             src="https://placehold.co/150x150/1E8E3E/ffffff?text=M"
+                             alt="Müşteri Profili Merve Ceylan Gülel">
+                        <div>
+                            <p class="font-bold text-lg primary-text">Merve Ceylan Gülel</p>
+                            <p class="text-sm text-gray-500">Müşteri</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer - Beyaz Arkaplan -->
+    <footer class="bg-white text-gray-800 py-12 border-t-2 border-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-gray-300 pb-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="logo.png" alt="Lens Optik Logo" class="h-8 w-auto">
+                        <h4 class="text-xl font-black text-gray-800">Lens Optik</h4>
+                    </div>
+                    <p class="text-gray-600 text-sm">Göz sağlığınız ve görüş kaliteniz için en iyi hizmeti sunuyoruz.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-gray-800">Hızlı Bağlantılar</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#hizmetler" class="text-gray-600 hover:text-gray-800 transition duration-300">Hizmetlerimiz</a></li>
+                        <li><a href="neden-biz.html" class="text-gray-600 hover:text-gray-800 transition duration-300">Neden Biz?</a></li>
+                        <li><a href="#yorumlar" class="text-gray-600 hover:text-gray-800 transition duration-300">Müşteri Yorumları</a></li>
+                        <li><a href="iletisim.html" class="text-gray-600 hover:text-gray-800 transition duration-300">İletişim</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-gray-800">İletişim</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>Tel: +90 505 596 32 16</li>
+                        <li>E-posta: info@lensoptik.com</li>
+                        <li>Adres: Şifa, İnönü Cd. No:147, 44100 Malatya Merkez/Malatya</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-gray-800">Sosyal Medya</h4>
+                    <!-- Basit SVG Sosyal Medya İkonları -->
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/lensoptik44/" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-800 transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-sm text-gray-500 mt-4">Tüm Hakları Saklıdır. | <a href="#" class="hover:text-primary-text text-gray-600">Gizlilik Politikası</a></p>
+        </div>
+    </footer>
+
+    <!-- Phone Search Modal -->
+    <div id="phoneSearchModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden items-center justify-center">
+        <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full mx-4 relative">
+            <button id="closeSearchModal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <h3 class="text-2xl font-bold secondary-color mb-4">Telefon Numarası Ara</h3>
+            <div class="space-y-4">
+                <input type="text" id="phoneSearchInput" placeholder="Telefon numarasını girin (örn: 505 596 32 16)" class="w-full border border-gray-300 rounded-xl p-3 focus:ring-2 focus:ring-primary-text focus:border-primary-text">
+                <button id="executeSearch" class="w-full primary-color text-white px-6 py-3 rounded-xl font-bold hover:primary-dark transition duration-300">
+                    Ara
+                </button>
+                <div id="searchResults" class="mt-4 hidden">
+                    <div class="bg-gray-50 p-4 rounded-xl">
+                        <p id="searchResultsText" class="text-sm text-gray-700"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Phone Search Button -->
+    <button id="phoneSearch" class="fixed bottom-24 right-8 bg-green-600 text-white p-4 rounded-full shadow-2xl hover:bg-green-700 transition-all duration-300 z-50 flex items-center justify-center w-14 h-14">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+        </svg>
+    </button>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-8 right-8 bg-primary-color text-white p-4 rounded-full shadow-2xl hover:primary-dark transition-all duration-300 opacity-0 pointer-events-none z-50 flex items-center justify-center w-14 h-14">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
